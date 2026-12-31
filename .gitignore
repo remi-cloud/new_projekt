@@ -59,3 +59,7 @@ PUBLIC_URL.txt
 .tunnel.log
 .tunnel-named.log
 .tools/
+
+# Prevent committing secrets and local databases
+*.key
+master.key

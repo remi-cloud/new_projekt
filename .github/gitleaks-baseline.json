@@ -1,0 +1,17 @@
+[
+  {
+    "rule": "generic-api-key",
+    "file": "backend/tests/test_fomo_ghost.py",
+    "sha256": "22c3e094d1da55829aeb7bf109e89818120fcac64a3edda5d28e89c91764aaf3"
+  },
+  {
+    "rule": "generic-api-key",
+    "file": "frontend/src/index.css",
+    "sha256": "50a92caa66b7760d09cfbdfbf06b149e6a0517b2c52e5338114558c3a988c297"
+  },
+  {
+    "rule": "generic-api-key",
+    "file": "frontend/src/styles/desk-scanner.css",
+    "sha256": "50a92caa66b7760d09cfbdfbf06b149e6a0517b2c52e5338114558c3a988c297"
+  }
+]
